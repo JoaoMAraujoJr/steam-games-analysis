@@ -2,7 +2,8 @@
 .venv/
 
 #Dados do projeto
-data/
+data/*
+!data/.gitkeep
 *.csv
 *.parquet
 *.xlsx
