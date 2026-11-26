@@ -1,0 +1,14 @@
+#Ambiente virtual
+.venv/
+
+#Dados do projeto
+data/
+*.csv
+*.parquet
+*.xlsx
+
+#Cache do Python
+__pycache__/
+.ipynb_checkpoints/
+.env
+
