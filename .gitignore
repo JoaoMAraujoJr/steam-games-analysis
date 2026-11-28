@@ -1,13 +1,8 @@
 #Ambiente virtual
 .venv/
-
-#Dados do projeto
-data/*
-!data/.gitkeep
+#Dados
 *.csv
-*.parquet
-*.xlsx
-
+*.pkl
 #Cache do Python
 __pycache__/
 .ipynb_checkpoints/
