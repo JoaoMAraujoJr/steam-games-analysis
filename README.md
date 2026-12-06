@@ -17,7 +17,13 @@ Análise exploratória e inferencial do dataset **Steam Games**, utilizando test
 │
 └── README.md
 ```
+## [Notebooks](notebooks/)
 
+- [Tratamento de Dados](notebooks/tratamento-de-dados.ipynb)
+- [Análise de Legenda vs. Nota](notebooks/analise-legenda-vs-nota.ipynb)
+- [Análise de Preço vs. Nota](notebooks/analise-preco-vs-nota.ipynb)
+- [Regressor Ensemble MLP de Notas](notebooks/regressor_esemble_mlp_de_notas.ipynb)
+  
 ## Tecnologias e Ferramentas
 
 <div align="left">
