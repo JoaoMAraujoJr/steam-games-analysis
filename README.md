@@ -37,6 +37,7 @@ Análise exploratória e inferencial do dataset **Steam Games**, utilizando test
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
 </div>
+
 ## Dataset Utilizado
 
 **[Steam Games: Top 1000 Games](https://www.kaggle.com/datasets/joebeachcapital/top-1000-steam-games)**
